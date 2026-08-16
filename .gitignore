@@ -141,3 +141,15 @@ dist
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
 .vite/
+
+# Next.js generated types
+next-env.d.ts
+
+# Vercel
+.vercel
+
+# Testing & formatting outputs
+.prettiercache
+playwright-report/
+test-results/
+
